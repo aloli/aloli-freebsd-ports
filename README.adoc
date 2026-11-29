@@ -7,6 +7,10 @@ publié sur `pkg.aloli.net`. Machine de construction décrite dans beryl
 l'overlay ne contient que nos propres logiciels ; tout le reste vient des
 paquets officiels.
 
+Ports construits : la liste `builder/aloli-pkglist` (une origine par
+ligne), lue par le builder dans son clone. Un nouveau port n'est construit
+qu'une fois ajouté à cette liste, à sa place alphabétique.
+
 == Ports
 
 [cols="2,1,3",options="header"]

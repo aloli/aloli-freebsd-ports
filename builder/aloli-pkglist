@@ -1,0 +1,24 @@
+# Ports construits par le builder (format pkglist de poudriere), lue dans le
+# clone du builder par la recette beryl poudriere-builder : un port absent
+# d'ici n'est jamais construit.
+# PostgreSQL MAISON sans JIT (pas de llvm19 ni de Python) : nom distinct de l'officiel.
+databases/postgresql18-server-aloli
+# Canal -devel de PostgreSQL 19 (serveur de test, avant la promotion).
+databases/postgresql19-server-aloli-devel
+# Empaquette une application Rails en un exécutable unique (aloli-crystal/crystalize).
+devel/crystalize
+finance/partiduo-admin
+finance/partiduo-admin-devel
+finance/partiduo-app
+finance/partiduo-app-devel
+# Client Tang : déverrouillage au boot des pools chiffrés (beryl tang-enroll).
+security/clevis-zfs
+security/partiduo-connect
+security/partiduo-connect-devel
+sysutils/partiduo-agent
+sysutils/partiduo-agent-devel
+# Sauvegarde des bases MySQL/MariaDB, PostgreSQL et SQLite (aloli-crystal/jawas).
+sysutils/jawas
+# nginx-lite MAISON d'aloli (lite + HTTP/2) : nom distinct de l'officiel.
+www/nginx-lite-aloli
+www/nginx-lite-aloli-devel
