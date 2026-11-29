@@ -17,6 +17,7 @@ CONFLICTS_INSTALL=	nginx nginx-devel nginx-full nginx-lite nginx-naxsi \
 # HEADERS_MORE : module tiers headers-more, COMPILÉ DANS nginx (sans DSO, donc
 # sans `load_module`) : `more_clear_headers Server;` (recette
 # nginx-lite-aloli) ne laisse plus voir nginx.
-OPTIONS_DEFAULT=	FILE_AIO HEADERS_MORE HTTP HTTP_SSL HTTPV2 IPV6 THREADS
+OPTIONS_DEFAULT=	FILE_AIO HEADERS_MORE HTTP HTTP_CACHE HTTP_REALIP \
+			HTTP_REWRITE HTTP_SSL HTTPV2 IPV6 PCRE_ONE THREADS
 
 .include "${MASTERDIR}/Makefile"
