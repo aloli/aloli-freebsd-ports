@@ -35,17 +35,6 @@ de construction des ports produits par `crystalize port` (sources de
 l'application récupérées sur le builder avant le bulk, avec une clé de
 déploiement posée par beryl). Source : `aloli-crystal/crystalize`.
 
-|`finance/partiduo-app`
-|`partiduo-app`
-|Serveur d'instance Partiduo : cœur, interface, toutes les extensions,
-convertisseur PDF de MODELES. Source : branche `production` de
-`aloli-partiduo/partiduo-dist` (*en attente* de cette branche).
-
-|`finance/partiduo-app-devel`
-|`partiduo-app-devel`
-|Même chose, branche `development` (port esclave). Destiné au serveur de
-test ; *exclusif* de `partiduo-app` (mêmes emplacements).
-
 |`finance/partiduo-admin`
 |`partiduo-admin`
 |Administration du parc : application web (`partiduo-admin`), ligne de
@@ -57,23 +46,16 @@ planification cron. Source : branche `production` de
 |`partiduo-admin-devel`
 |Même chose, branche `development` (port esclave).
 
-|`sysutils/partiduo-agent`
-|`partiduo-agent`
-|Exécutant de l'administration sur un serveur d'hébergement, ses deux
-enveloppes de sudo et leurs règles. Même source que `partiduo-admin`.
+|`finance/partiduo-app`
+|`partiduo-app`
+|Serveur d'instance Partiduo : cœur, interface, toutes les extensions,
+convertisseur PDF de MODELES. Source : branche `production` de
+`aloli-partiduo/partiduo-dist` (*en attente* de cette branche).
 
-|`sysutils/partiduo-agent-devel`
-|`partiduo-agent-devel`
-|Même chose, branche `development` (port esclave).
-
-|`sysutils/jawas`
-|`jawas`
-|Sauvegarde des bases MySQL/MariaDB, PostgreSQL et SQLite (réinterprétation
-d'automysqlbackup) : un dump compressé par base, séries quotidienne,
-hebdomadaire et mensuelle, sommes SHA-256. Configuration
-`/usr/local/etc/jawas/config.toml` (modèle `config.toml.sample`) ; les
-outils de dump de chaque moteur sont à installer sur le serveur
-(`pkg-message`). Source : `aloli-crystal/jawas`.
+|`finance/partiduo-app-devel`
+|`partiduo-app-devel`
+|Même chose, branche `development` (port esclave). Destiné au serveur de
+test ; *exclusif* de `partiduo-app` (mêmes emplacements).
 
 |`security/clevis-zfs`
 |`clevis-zfs`
@@ -90,6 +72,24 @@ source que `partiduo-admin` ; installé à part (`connect.<domaine>`).
 
 |`security/partiduo-connect-devel`
 |`partiduo-connect-devel`
+|Même chose, branche `development` (port esclave).
+
+|`sysutils/jawas`
+|`jawas`
+|Sauvegarde des bases MySQL/MariaDB, PostgreSQL et SQLite (réinterprétation
+d'automysqlbackup) : un dump compressé par base, séries quotidienne,
+hebdomadaire et mensuelle, sommes SHA-256. Configuration
+`/usr/local/etc/jawas/config.toml` (modèle `config.toml.sample`) ; les
+outils de dump de chaque moteur sont à installer sur le serveur
+(`pkg-message`). Source : `aloli-crystal/jawas`.
+
+|`sysutils/partiduo-agent`
+|`partiduo-agent`
+|Exécutant de l'administration sur un serveur d'hébergement, ses deux
+enveloppes de sudo et leurs règles. Même source que `partiduo-admin`.
+
+|`sysutils/partiduo-agent-devel`
+|`partiduo-agent-devel`
 |Même chose, branche `development` (port esclave).
 
 |`www/nginx-lite-aloli`
