@@ -94,16 +94,16 @@ enveloppes de sudo et leurs règles. Même source que `partiduo-admin`.
 
 |`www/nginx-lite-aloli`
 |`nginx-lite-aloli`
-|nginx allégé (options de `nginx-lite`) + HTTP/2, sans cache proxy ni
-realip (port esclave de `www/nginx`). Nom distinct du paquet officiel
-`nginx-lite` : jamais de chevauchement. Installé par la recette beryl
-privée `nginx-lite-aloli`.
+|nginx allégé (options de `nginx-lite`) + HTTP/2 + IPv6 + module tiers
+headers-more compilé dans nginx (en-tête `Server` retiré) ; port esclave de
+`www/nginx`, mêmes options que `nginx-lite-quimeo`. Nom distinct du paquet
+officiel `nginx-lite` : jamais de chevauchement. Installé par la recette
+beryl privée `nginx-lite-aloli`.
 
 |`www/nginx-lite-aloli-devel`
 |`nginx-lite-aloli-devel`
 |Même chose, canal `-devel` (serveur de test, avant promotion en
-`nginx-lite-aloli`) ; en plus : module tiers headers-more compilé dans nginx
-(en-tête `Server` retiré).
+`nginx-lite-aloli`).
 |===
 
 Une seule version par serveur : `partiduo-app-devel` s'installe aux mêmes
