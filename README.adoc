@@ -100,9 +100,8 @@ enveloppes de sudo et leurs règles. Même source que `partiduo-admin`.
 |`nginx-lite-aloli`
 |nginx allégé (options de `nginx-lite`) + HTTP/2 + IPv6 + module tiers
 headers-more compilé dans nginx (en-tête `Server` retiré) ; port esclave de
-`www/nginx`, mêmes options que `nginx-lite-quimeo`. Nom distinct du paquet
-officiel `nginx-lite` : jamais de chevauchement. Installé par la recette
-beryl privée `nginx-lite-aloli`.
+`www/nginx`. Nom distinct du paquet officiel `nginx-lite` : jamais de
+chevauchement. Installé par la recette beryl privée `nginx-lite-aloli`.
 
 |`www/nginx-lite-aloli-devel`
 |`nginx-lite-aloli-devel`
