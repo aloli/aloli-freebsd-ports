@@ -1,0 +1,43 @@
+#!/bin/sh
+#
+# Renouvellement quotidien des certificats par Bezel.
+#
+# Dans /etc/periodic.conf :
+#   daily_bezel_enable="YES"         activer (défaut : NO)
+#   daily_bezel_user="acme"          utilisateur qui lance Bezel
+#   daily_bezel_random_delay="3600"  attente au hasard, en secondes, avant de
+#                                    contacter l'autorité ; seulement s'il y a
+#                                    quelque chose à faire, et jamais quand
+#                                    periodic est lancé à la main
+
+if [ -r /etc/defaults/periodic.conf ]; then
+	. /etc/defaults/periodic.conf
+	source_periodic_confs
+fi
+
+: ${daily_bezel_enable="NO"}
+: ${daily_bezel_user="acme"}
+: ${daily_bezel_random_delay="3600"}
+
+rc=0
+
+case "$daily_bezel_enable" in
+[Yy][Ee][Ss])
+	echo
+	echo "Renewing TLS certificates (bezel):"
+
+	[ -n "$PERIODIC_IS_INTERACTIVE" ] && daily_bezel_random_delay=0
+
+	/usr/bin/su "$daily_bezel_user" -c \
+		"%%PREFIX%%/bin/bezel renew --apply --random-delay $daily_bezel_random_delay" 2>&1
+	# Bezel : 0 = renouvelé, 2 = rien à faire, autre = échec.
+	# periodic(8) : 0 = rien à signaler, 1 = à signaler, 3 = grave.
+	case $? in
+	0)	rc=1 ;;
+	2)	rc=0 ;;
+	*)	rc=3 ;;
+	esac
+	;;
+esac
+
+exit $rc

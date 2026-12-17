@@ -1,0 +1,27 @@
+[
+{ type: install
+  message: <<EOM
+Bezel reads /usr/local/etc/bezel/bezel.toml (template installed as
+bezel.toml.sample) and keeps its keys and certificates in
+/var/db/acme/bezel. Always run it as the acme user:
+
+  su acme -c 'bezel check'
+  su acme -c 'bezel issue www.example.com'            # dry-run
+  su acme -c 'bezel issue www.example.com --apply'
+
+Start with the Let's Encrypt staging authority.
+
+To reload a service after a renewal, install security/sudo and allow that
+single command, for instance in /usr/local/etc/sudoers.d/bezel:
+
+  acme ALL=(root) NOPASSWD: /usr/sbin/service nginx reload
+
+Daily renewal, in /etc/periodic.conf:
+
+  daily_bezel_enable="YES"
+
+If acme.sh already manages a certificate on this host, remove it from
+acme.sh once the Bezel one is in use.
+EOM
+}
+]

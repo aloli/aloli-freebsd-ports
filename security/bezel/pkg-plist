@@ -1,0 +1,4 @@
+bin/bezel
+etc/periodic/daily/500.bezel
+@sample etc/bezel/bezel.toml.sample
+@dir(acme,acme,0750) /var/db/acme

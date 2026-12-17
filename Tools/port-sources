@@ -6,6 +6,7 @@
 #
 # Les ports Partiduo n'y sont pas : canal -devel suivi par commit et lock
 # d'empaquetage (voir README.adoc, « Sources hors ligne »).
+aloli-crystal/bezel	security/bezel
 aloli-crystal/clevis-zfs	security/clevis-zfs
 aloli-crystal/crystalize	devel/crystalize
 aloli-crystal/jawas	sysutils/jawas

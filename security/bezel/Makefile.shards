@@ -1,0 +1,2 @@
+# Amorce : remplacée par Tools/port-bump (ou Tools/shards-tuples), qui écrit aussi distinfo.
+DISTVERSION=	0.0.0

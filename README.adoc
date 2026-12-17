@@ -61,6 +61,14 @@ convertisseur PDF de MODELES. Source : branche `production` de
 |Même chose, branche `development` (port esclave). Destiné au serveur de
 test ; *exclusif* de `partiduo-app` (mêmes emplacements).
 
+|`security/bezel`
+|`bezel`
+|Client ACME (Let's Encrypt et autres autorités) : émission, renouvellement
+et déploiement des certificats TLS, par HTTP-01 ou DNS-01. Configuration
+`/usr/local/etc/bezel/bezel.toml` (modèle `bezel.toml.sample`), utilisateur
+`acme`, script `periodic(8)` quotidien à activer (`daily_bezel_enable`).
+Source : `aloli-crystal/bezel`.
+
 |`security/clevis-zfs`
 |`clevis-zfs`
 |Client Tang : déverrouillage sans opérateur, au démarrage, des datasets

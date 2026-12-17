@@ -1,0 +1,14 @@
+Bezel obtains, renews and deploys TLS certificates from Let's Encrypt and
+other ACME (RFC 8555) certificate authorities. It is a single native
+program, with no Python and no shell scripts to source.
+
+- HTTP-01 through the running web server (webroot) or standalone, with the
+  service that holds the port stopped and always started again
+- DNS-01 for wildcard certificates, through your own scripts or built-in
+  DNS providers, with DNS alias mode (CNAME)
+- one TOML configuration file without any secret; API credentials are read
+  from a vault encrypted with age
+- unattended renewal through periodic(8); a failed deployment is replayed
+  at the next run
+- dry-run by default (--apply to act), distinct exit codes
+- runs as the unprivileged acme user and never touches acme.sh data

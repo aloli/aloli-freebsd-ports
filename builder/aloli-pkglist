@@ -11,6 +11,8 @@ finance/partiduo-admin
 finance/partiduo-admin-devel
 finance/partiduo-app
 finance/partiduo-app-devel
+# Client ACME : certificats TLS (aloli-crystal/bezel).
+security/bezel
 # Client Tang : déverrouillage au boot des pools chiffrés (beryl tang-enroll).
 security/clevis-zfs
 security/partiduo-connect
