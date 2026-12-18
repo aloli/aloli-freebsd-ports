@@ -1,0 +1,15 @@
+TIMESTAMP = 1797584678
+SHA256 (aloli-crystal/aloli-crystal-bezel-0.1.13-990fa8dc881b3281c383008241033c30e198f623_GH0.tar.gz) = 0a56728be5012717b135fc012e19f5dbec1500a27a3b4d3d27d3a4149a337277
+SIZE (aloli-crystal/aloli-crystal-bezel-0.1.13-990fa8dc881b3281c383008241033c30e198f623_GH0.tar.gz) = 176872
+SHA256 (aloli-crystal/aloli-crystal-acme-c89e3ed1367d26abd78664047bf0dcf8645bfb30_GH0.tar.gz) = e816449b74851af88102cdb92eef2473647ba381eec25a8905876c44c89f29ba
+SIZE (aloli-crystal/aloli-crystal-acme-c89e3ed1367d26abd78664047bf0dcf8645bfb30_GH0.tar.gz) = 87871
+SHA256 (aloli-crystal/crystal-ameba-ameba-9a19f5f98abdf792a5a0ef6ca5c5d89459740e2f_GH0.tar.gz) = 6f62648a4ec42ae4ff30c8cb233b0e1b137192017d49449ca0512f75f3aea68e
+SIZE (aloli-crystal/crystal-ameba-ameba-9a19f5f98abdf792a5a0ef6ca5c5d89459740e2f_GH0.tar.gz) = 200913
+SHA256 (aloli-crystal/aloli-crystal-api-gandi-2bbe0d826c8e14392c78fed172d6fa1c3ace234b_GH0.tar.gz) = a97726256a6ff5c5bed7ba22b61467dc81373e586a94bc1989f8c9c6c05d6240
+SIZE (aloli-crystal/aloli-crystal-api-gandi-2bbe0d826c8e14392c78fed172d6fa1c3ace234b_GH0.tar.gz) = 6722
+SHA256 (aloli-crystal/aloli-crystal-api-hetzner-c70bb3a27349cdf21eb132bbb6ed4ebbdb4f3764_GH0.tar.gz) = b6c5af4d8a68b4d0006a7677454c7c2a161c6deeabbbce0bbe0bcba8b04bcd04
+SIZE (aloli-crystal/aloli-crystal-api-hetzner-c70bb3a27349cdf21eb132bbb6ed4ebbdb4f3764_GH0.tar.gz) = 33888
+SHA256 (aloli-crystal/aloli-crystal-api-ovh-a4ea8226de17c4b63c8b0644d8280240709490b9_GH0.tar.gz) = 9b430f638914f22c18ca5e93b32e07efd88cd178ff2172be967ee2b4c38301c1
+SIZE (aloli-crystal/aloli-crystal-api-ovh-a4ea8226de17c4b63c8b0644d8280240709490b9_GH0.tar.gz) = 50905
+SHA256 (aloli-crystal/aloli-crystal-toml-3cd645c67b83ce5b055bb0ae041d68fc354c7281_GH0.tar.gz) = 367b660387bc40aa68ff3815fd218c4fcfa0004d43522ba5233b91ed4043f8f6
+SIZE (aloli-crystal/aloli-crystal-toml-3cd645c67b83ce5b055bb0ae041d68fc354c7281_GH0.tar.gz) = 47381
